@@ -35,7 +35,7 @@ cmake --build .
    * `http://127.0.0` или несуществующий путь — вернёт статус **`404 Not Found`**.
 
 ## Демонстрация работы
-
+https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/http_server/image/Снимок%20экрана%202026-12-02%20130023.png
 
 
 
