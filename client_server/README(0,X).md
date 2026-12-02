@@ -49,8 +49,7 @@ cmake --build .
 
 Снимок экрана 2026-12-02 092256.png
 
-
-Снимок экрана 2026-12-02 092151.png
+](https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/client_server/image/Снимок%20экрана%202026-12-02%20092151.png)
 
 Снимок экрана 2026-12-02 092205.png
 
