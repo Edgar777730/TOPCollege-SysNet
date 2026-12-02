@@ -49,12 +49,6 @@ cmake --build .
 
 После запуска сервера (`server_udp.exe`) и двух экземпляров клиента (`client_udp.exe`) открываются игровые окна участников. При попытке запустить третьего пользователя подключение отклоняется сервером:
 
-![Скриншот 1](https://github.com)
-
-![Скриншот 2](https://github.com)
-
-![Скриншот 3](https://github.com)
-
 
 (https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/client_server/image/Снимок%20экрана%202026-12-02%20092256.png)
 
