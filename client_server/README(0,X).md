@@ -47,12 +47,12 @@ cmake --build .
 
 вот как запустил нажал на папку client_udp.exe и открваеться 
 
-Снимок экрана 2026-12-02 092256.png
+(https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/client_server/image/Снимок%20экрана%202026-12-02%20092256.png)
 
-](https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/client_server/image/Снимок%20экрана%202026-12-02%20092151.png)
+(https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/client_server/image/Снимок%20экрана%202026-12-02%20092151.png)
 
 
-](https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/client_server/image/Снимок%20экрана%202026-12-02%20092205.png)
+(https://github.com/Edgar777730/TOPCollege-SysNet/blob/master/client_server/image/Снимок%20экрана%202026-12-02%20092205.png)
 
 
 а также я пыталя открыть 3 пользователя но не получилось 
