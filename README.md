@@ -21,7 +21,7 @@
 | 4 | Полноценный чат с рассылкой сообщений всем клиентам | [[`04_broadcast_chat/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/04_broadcast_chat) | TCP, многопоточность (клиент/сервер) |
 | 5 | Сетевая игра «Крестики-нолики» с валидацией ходов | [[`client_server/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/client_server) | UDP, фильтрация по `sockaddr_in` |
 | 6 | HTTP/1.1-сервер для отображения `.txt` и `.log` файлов | [[`http_server/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/http_server) | TCP, HTTP GET, статус `404` |
-
+| 7 | Сетевая игра «Крестики-нолики» с валидацией ходов | [`client_server/`](client_server/) | UDP, фильтрация по `sockaddr_in` |
 ---
 
 ## Базовые шаблоны с лекций
