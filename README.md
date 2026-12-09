@@ -26,9 +26,9 @@
 
 ## Базовые шаблоны с лекций
 
-* [`include/`](https://github.com) — кроссплатформенный заголовок `network_common.hpp` и сериализация `serialized_data.hpp`.
-* [`serialization/`](https://github.com) — передача пользовательских структур по сети в виде потока байт.
-* [`async_connections/`](https://github.com) — асинхронная обработка клиентов в отдельных потоках (`std::thread`).
+* [[`include/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/include) — кроссплатформенный заголовок `network_common.hpp` и сериализация `serialized_data.hpp`.
+* [[`serialization/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/serialization) — передача пользовательских структур по сети в виде потока байт.
+* [[`async_connections/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/async_connections) — асинхронная обработка клиентов в отдельных потоках (`std::thread`).
 
 ---
 
