@@ -19,8 +19,8 @@
 | 2 | Сетевая игра «Камень, ножницы, бумага» на 2 игроков | [[`02_rps_game/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/02_rps_game) | TCP, `network_common.hpp`|
 | 3 | Многопользовательский чат (вывод сообщений на сервере) | [[`03_server_chat/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/03_server_chat) | TCP, `std::thread`, `std::mutex` |
 | 4 | Полноценный чат с рассылкой сообщений всем клиентам | [[`04_broadcast_chat/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/04_broadcast_chat) | TCP, многопоточность (клиент/сервер) |
-| 5 | Сетевая игра «Крестики-нолики» с валидацией ходов | [`client_server/`](https://github.com) | UDP, фильтрация по `sockaddr_in` |
-| 6 | HTTP/1.1-сервер для отображения `.txt` и `.log` файлов | [`http_server/`](https://github.com) | TCP, HTTP GET, статус `404` |
+| 5 | Сетевая игра «Крестики-нолики» с валидацией ходов | [[`client_server/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/client_server) | UDP, фильтрация по `sockaddr_in` |
+| 6 | HTTP/1.1-сервер для отображения `.txt` и `.log` файлов | [[`http_server/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/http_server) | TCP, HTTP GET, статус `404` |
 
 ---
 
