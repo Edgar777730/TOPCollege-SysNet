@@ -15,20 +15,21 @@
 
 | № | Задание | Папка в репозитории | Протокол / Технология |
 | :-: | :--- | :--- | :--- |
-| 1 | ООП-обёртка для работы с сокетами (`TcpSocket.hpp`) | [[`01_oop_socket/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/01_oop_socket) | TCP, RAII, Winsock2 |
-| 2 | Сетевая игра «Камень, ножницы, бумага» на 2 игроков | [[`02_rps_game/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/02_rps_game) | TCP, `network_common.hpp`|
-| 3 | Многопользовательский чат (вывод сообщений на сервере) | [[`03_server_chat/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/03_server_chat) | TCP, `std::thread`, `std::mutex` |
-| 4 | Полноценный чат с рассылкой сообщений всем клиентам | [[`04_broadcast_chat/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/04_broadcast_chat) | TCP, многопоточность (клиент/сервер) |
-| 5 | Сетевая игра «Крестики-нолики» с валидацией ходов | [[`client_server/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/client_server) | UDP, фильтрация по `sockaddr_in` |
-| 6 | HTTP/1.1-сервер для отображения `.txt` и `.log` файлов | [[`http_server/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/http_server) | TCP, HTTP GET, статус `404` |
-| 7 | Сетевая игра «Крестики-нолики» с валидацией ходов | [`client_server/`](client_server/) | UDP, фильтрация по `sockaddr_in` |
+| 1 | ООП-обёртка для работы с сокетами (`TcpSocket.hpp`) | [`01_oop_socket/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/01_oop_socket) | TCP, RAII, Winsock2 |
+| 2 | Сетевая игра «Камень, ножницы, бумага» на 2 игроков | [`02_rps_game/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/02_rps_game) | TCP, `network_common.hpp` |
+| 3 | **ДЗ №3:** Сервис заявок в техподдержку (сериализация и лог в файл) | [`support_tickets/`](https://github.com) | TCP, бинарная сериализация |
+| 4 | Многопользовательский чат (вывод сообщений на сервере) | [`03_server_chat/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/03_server_chat) | TCP, `std::thread`, `std::mutex` |
+| 5 | Полноценный чат с рассылкой сообщений всем клиентам | [`04_broadcast_chat/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/04_broadcast_chat) | TCP, многопоточность (клиент/сервер) |
+| 6 | **ДЗ №5:** HTTP/1.1-сервер для отображения `.txt` и `.log` файлов | [`http_server/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/http_server) | TCP, HTTP GET, `<filesystem>` |
+| 7 | Сетевая игра «Крестики-нолики» с валидацией ходов | [`client_server/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/client_server) | UDP, фильтрация по `sockaddr_in` |
+
 ---
 
 ## Базовые шаблоны с лекций
 
-* [[`include/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/include) — кроссплатформенный заголовок `network_common.hpp` и сериализация `serialized_data.hpp`.
-* [[`serialization/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/serialization) — передача пользовательских структур по сети в виде потока байт.
-* [[`async_connections/`](https://github.com)](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/async_connections) — асинхронная обработка клиентов в отдельных потоках (`std::thread`).
+* [`include/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/include) — кроссплатформенный заголовок `network_common.hpp` и сериализация `serialized_data.hpp`.
+* [`serialization/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/serialization) — передача пользовательских структур по сети в виде потока байт.
+* [`async_connections/`](https://github.com/Edgar777730/TOPCollege-SysNet/tree/master/async_connections) — асинхронная обработка клиентов в отдельных потоках (`std::thread`).
 
 ---
 
