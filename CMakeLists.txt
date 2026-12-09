@@ -28,6 +28,7 @@ add_compile_options(-Wall -Wextra -Wpedantic -Werror)
 endif()
 
 # Подпроекты
+add_subdirectory(support_tickets)
 add_subdirectory(03_server_chat)
 add_subdirectory(01_oop_socket)
 add_subdirectory(client_server)
